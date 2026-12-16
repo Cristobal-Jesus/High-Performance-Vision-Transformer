@@ -40,6 +40,16 @@ accuracy, latency and energy:
 
 ---
 
+## Experimental results
+
+I compared a Vision Transformer trained from scratch with pretrained ResNet-50 and ViT-B/16 baselines on a 20-class classification task. Both pretrained models achieved higher test accuracy in this comparison. The runs used different initial weights, so the gap cannot be attributed to architecture alone.
+
+| Test accuracy by model | Training and validation on an NVIDIA H200 |
+| :---: | :---: |
+| [![Test accuracy comparison](outputs/inference/model_comparison/accuracy_comparison.png)](outputs/inference/model_comparison/accuracy_comparison.png) | [![Accuracy and loss across training epochs](outputs/figures/transformer/H200/e384/training_curves.png)](outputs/figures/transformer/H200/e384/training_curves.png) |
+
+[Open the model comparison table](outputs/inference/model_comparison/model_comparison_table.png) · [Browse experiment figures](outputs/figures/)
+
 ## Repository Structure
 
 ```
@@ -106,7 +116,7 @@ TrabajoFinGrado/
 
 ```bash
 # 1) Clone the repository
-git clone <repo-url> TrabajoFinGrado
+git clone https://github.com/Cristobal-Jesus/High-Performance-Vision-Transformer.git TrabajoFinGrado
 cd TrabajoFinGrado
 
 # 2) Create and activate a virtual environment (Python 3.11)
